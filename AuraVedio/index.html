@@ -1,0 +1,88 @@
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+  }
+  
+  .id-1 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+  }
+  .h1{
+    background-color: black;
+    text-shadow: none;
+    color: #f5f5f5;
+    text-align: center;
+    margin-top: 25px;
+    border-radius: 74px ;
+  }
+  .video-box {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+  }
+
+  .video-box:hover {
+    transform: scale(1.05);
+  }
+
+  .video-box iframe {
+    width: 100%;
+    height: 180px;
+    border: none;
+  }
+    /* 🔥 Responsive iframe (16:9 ratio) */
+  .video-box iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+  }
+
+  /* 📱 Small device tweak */
+  @media (max-width: 480px) {
+    .id-1 {
+      padding: 10px;
+      gap: 15px;
+    }
+  }
+</style>
+
+<title>Videos</title>
+</head>
+<body>
+<h1 class="h1">Some Favourite Movies</h1>
+<div class="id-1">
+
+  <div class="video-box">
+    <iframe src="https://www.youtube.com/embed/ml1n5OMuNhs"></iframe>
+  </div>
+
+  <div class="video-box">
+    <iframe src="https://www.youtube.com/embed/nzsKx0ipk-A"></iframe>
+  </div>
+
+  <div class="video-box">
+    <iframe src="https://www.youtube.com/embed/ldmPWRb-XcM"></iframe>
+  </div>
+
+  <div class="video-box">
+    <iframe src="https://www.youtube.com/embed/ec0qnxf9aac"></iframe>
+  </div>
+
+  
+  
+  <div class="video-box">
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/gKizDojsdvs?si=l1GRW7SkyusGKUUc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+
+
+</div>
+
+
+</body>
+</html>
